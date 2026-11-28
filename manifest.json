@@ -1,0 +1,413 @@
+{
+ "slug": "dpool",
+ "artist": "Artist TBC",
+ "album": "DPOOL",
+ "subtitle": "V6 R01A covers",
+ "year": 2026,
+ "cover": "artwork/cover.jpg",
+ "total_duration": 1727.9,
+ "track_count": 9,
+ "explicit": false,
+ "status": "COMPLETE (one take per track; audio unauditioned by a human)",
+ "description": "Nine tracks, one take each, from the Suno playlist DPOOL (created 21 September 2026, sampled). AI-assisted music; music and vocals generated with Suno.",
+ "released": null,
+ "selection_summary": "Every track has one take only (the Suno Studio export). None is liked in Suno, so no takes were compared or swapped. The notes below are what the measurements found; a flag is a reason for a human to listen, not a verdict.",
+ "links": {},
+ "credits": {
+  "band": "Artist: not recorded anywhere locally (the ledger lists it as unknown), so it is shown as TBC.",
+  "producer_writer": "Producer / writer: TBC. No producer or writer credit is recorded in any local file, so none is claimed here.",
+  "voice_and_music": "Generated with Suno (Studio multitrack mixdowns of the original clips). No human vocalist or live band.",
+  "artwork": "No artwork for this album exists locally. The cover is a labelled placeholder drawn for the archive (the title DPOOL in off-white on a black field above an abstract red pool); it is not official artwork.",
+  "lyrics": "No lyrics are held locally for this album. None are shown, and none were transcribed or invented."
+ },
+ "audio_note": "MP3 320 kbps 48 kHz, mastered here from Suno Studio Multitrack mixdowns (WAV 48 kHz 32-bit float, kept untouched) to about -11.5 LUFS with a look-ahead peak limiter; true peak at or below -1.0 dBTP on the MP3s.",
+ "alternates": "None exported. Suno may hold other takes or versions (see the ledger), but only one take per track was downloaded.",
+ "tracks": [
+  {
+   "n": 1,
+   "title": "GREW UP TOO QUICK",
+   "src": "audio/01-grew-up-too-quick.mp3",
+   "download": "audio/01-grew-up-too-quick.mp3",
+   "duration": 209.18,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "1fce4207-7235-4061-bc23-907d0c7454a8",
+   "suno_url": "https://suno.com/song/1fce4207-7235-4061-bc23-907d0c7454a8",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Ends on a bed at about -31 dB rather than a fade-out and is cut off there."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323581,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.2,
+    "lra": 7.2,
+    "source_lufs": -15.6,
+    "source_true_peak_dbtp": -1.0,
+    "gain_db": 4.1,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -31.399999618530273,
+    "last_20ms_rms_db": -32.400001525878906,
+    "body_db": -14.699999809265137,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 2,
+   "title": "SOUL SURGERY",
+   "src": "audio/02-soul-surgery.mp3",
+   "download": "audio/02-soul-surgery.mp3",
+   "duration": 159.14,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "feae8a82-db8b-4b87-ae47-1aa5105a9eec",
+   "suno_url": "https://suno.com/song/feae8a82-db8b-4b87-ae47-1aa5105a9eec",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -76 dB)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324706,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.5,
+    "true_peak_dbtp": -1.1,
+    "lra": 4.6,
+    "source_lufs": -16.2,
+    "source_true_peak_dbtp": -3.5,
+    "gain_db": 4.7,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -76.5,
+    "last_20ms_rms_db": -71.69999694824219,
+    "body_db": -14.699999809265137,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 3,
+   "title": "LEAKING HALO",
+   "src": "audio/03-leaking-halo.mp3",
+   "download": "audio/03-leaking-halo.mp3",
+   "duration": 250.46,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "ff22e889-19fb-47fd-881a-ff68ebbe3246",
+   "suno_url": "https://suno.com/song/ff22e889-19fb-47fd-881a-ff68ebbe3246",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 322990,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.5,
+    "true_peak_dbtp": -1.2,
+    "lra": 7.1,
+    "source_lufs": -15.6,
+    "source_true_peak_dbtp": -0.6,
+    "gain_db": 4.4,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -42.400001525878906,
+    "last_20ms_rms_db": -40.70000076293945,
+    "body_db": -20.200000762939453,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 4,
+   "title": "VEIN ROULETTE",
+   "src": "audio/04-vein-roulette.mp3",
+   "download": "audio/04-vein-roulette.mp3",
+   "duration": 184.94,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "25e8cdcb-197f-4078-b3da-2e296cc15acb",
+   "suno_url": "https://suno.com/song/25e8cdcb-197f-4078-b3da-2e296cc15acb",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Short dips below -55 dB around 20 s (may be deliberate)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324050,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.1,
+    "lra": 7.4,
+    "source_lufs": -16.4,
+    "source_true_peak_dbtp": -3.0,
+    "gain_db": 4.9,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -48.29999923706055,
+    "last_20ms_rms_db": -45.599998474121094,
+    "body_db": -15.100000381469727,
+    "internal_silences_s": [
+     20.2
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "title": "FOURTH WALL FUNERAL",
+   "src": "audio/05-fourth-wall-funeral.mp3",
+   "download": "audio/05-fourth-wall-funeral.mp3",
+   "duration": 160.68,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "7a58d970-df12-4f07-93ea-f9deb2047736",
+   "suno_url": "https://suno.com/song/7a58d970-df12-4f07-93ea-f9deb2047736",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Ends on a bed at about -26 dB rather than a fade-out and is cut off there.",
+    "Short dips below -55 dB around 152 s (may be deliberate)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324662,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.2,
+    "lra": 5.4,
+    "source_lufs": -15.6,
+    "source_true_peak_dbtp": -1.6,
+    "gain_db": 4.1,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -25.5,
+    "last_20ms_rms_db": -51.400001525878906,
+    "body_db": -14.600000381469727,
+    "internal_silences_s": [
+     152.5
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "title": "REGEN PROTOCOL",
+   "src": "audio/06-regen-protocol.mp3",
+   "download": "audio/06-regen-protocol.mp3",
+   "duration": 68.54,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "9309a5e4-97f1-4e85-b75a-104bb2797cd6",
+   "suno_url": "https://suno.com/song/9309a5e4-97f1-4e85-b75a-104bb2797cd6",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Ends on a bed at about -20 dB rather than a fade-out and is cut off there.",
+    "Short dips below -55 dB around 1, 2, 18, 50 s (may be deliberate).",
+    "A dip to about -35 dB lasting about 0.1 s, roughly 1.4 s before the end, then the music returns (possibly deliberate)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 330928,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.2,
+    "lra": 4.2,
+    "source_lufs": -14.9,
+    "source_true_peak_dbtp": -1.8,
+    "gain_db": 3.4,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -19.700000762939453,
+    "last_20ms_rms_db": -26.600000381469727,
+    "body_db": -18.5,
+    "internal_silences_s": [
+     1.4,
+     1.5,
+     1.6,
+     17.9,
+     18.0,
+     50.0,
+     54.4,
+     56.5
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "title": "MIRROR BLADE",
+   "src": "audio/07-mirror-blade.mp3",
+   "download": "audio/07-mirror-blade.mp3",
+   "duration": 222.0,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "358ee1a7-9a82-47af-9eff-7d9beeb3aaf1",
+   "suno_url": "https://suno.com/song/358ee1a7-9a82-47af-9eff-7d9beeb3aaf1",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323374,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.2,
+    "lra": 7.5,
+    "source_lufs": -14.6,
+    "source_true_peak_dbtp": -1.2,
+    "gain_db": 3.1,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -43.79999923706055,
+    "last_20ms_rms_db": -42.70000076293945,
+    "body_db": -12.199999809265137,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 8,
+   "title": "CHIMICHANGA SACRAMENT",
+   "src": "audio/08-chimichanga-sacrament.mp3",
+   "download": "audio/08-chimichanga-sacrament.mp3",
+   "duration": 279.58,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "34affbd0-719a-4633-9c2a-ecc5c3a1b0c6",
+   "suno_url": "https://suno.com/song/34affbd0-719a-4633-9c2a-ecc5c3a1b0c6",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Ends on a bed at about -23 dB rather than a fade-out and is cut off there.",
+    "Short dips below -55 dB around 28, 130, 131, 232 s (may be deliberate)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 322679,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.4,
+    "lra": 6.9,
+    "source_lufs": -15.7,
+    "source_true_peak_dbtp": -2.0,
+    "gain_db": 4.2,
+    "limiter_ceiling_db": -1.7
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -23.299999237060547,
+    "last_20ms_rms_db": -28.700000762939453,
+    "body_db": -13.600000381469727,
+    "internal_silences_s": [
+     28.2,
+     130.2,
+     130.8,
+     232.0,
+     232.1,
+     232.2,
+     233.8,
+     233.9
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "title": "FADE TO BLACK MARKET",
+   "src": "audio/09-fade-to-black-market.mp3",
+   "download": "audio/09-fade-to-black-market.mp3",
+   "duration": 193.34,
+   "note": "One take",
+   "lyrics_file": null,
+   "suno_id": "71a0b5eb-d93b-4e3e-a39c-828581ef260d",
+   "suno_url": "https://suno.com/song/71a0b5eb-d93b-4e3e-a39c-828581ef260d",
+   "selection": "The only take downloaded (Suno Studio export), so there was no choice to make.",
+   "selection_rule": "only take",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -79 dB).",
+    "Short dips below -55 dB around 192 s (may be deliberate)."
+   ],
+   "alternates": [],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323874,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.4,
+    "lra": 6.7,
+    "source_lufs": -15.7,
+    "source_true_peak_dbtp": -1.4,
+    "gain_db": 4.5,
+    "limiter_ceiling_db": -1.7
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -79.19999694824219,
+    "last_20ms_rms_db": -70.0999984741211,
+    "body_db": -14.899999618530273,
+    "internal_silences_s": [
+     192.2,
+     192.3
+    ]
+   }
+  }
+ ]
+}
